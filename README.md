@@ -60,7 +60,6 @@ Each card replays what the project actually does. Click one to open the repo.
 
 | Month | Contributions |
 | --- | ---: |
-| Nov 2025 | 0 |
 | Dec 2025 | 0 |
 | Jan 2026 | 48 |
 | Feb 2026 | 28 |
@@ -73,8 +72,8 @@ Each card replays what the project actually does. Click one to open the repo.
 | Sep 2026 | 3 |
 | Oct 2026 | 35 |
 | Nov 2026 | 119 |
-| Dec 2026 | 43 |
-| **Total** | **766** |
+| Dec 2026 | 54 |
+| **Total** | **777** |
 
 <!-- activity-table:end -->
 
