@@ -72,8 +72,8 @@ Each card replays what the project actually does. Click one to open the repo.
 | Sep 2026 | 3 |
 | Oct 2026 | 35 |
 | Nov 2026 | 119 |
-| Dec 2026 | 91 |
-| **Total** | **814** |
+| Dec 2026 | 95 |
+| **Total** | **818** |
 
 <!-- activity-table:end -->
 
